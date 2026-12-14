@@ -1,6 +1,6 @@
 # proxmox-perfect-woocommerce
 
-![Proxmox VE 8.x](https://img.shields.io/badge/Proxmox_VE-8.x-E57000?logo=proxmox&logoColor=white)
+![Proxmox VE 8.x | 9.x](https://img.shields.io/badge/Proxmox_VE-8.x_%7C_9.x-E57000?logo=proxmox&logoColor=white)
 ![Ubuntu 24.04](https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420?logo=ubuntu&logoColor=white)
 ![Debian 13](https://img.shields.io/badge/Debian-13_Trixie-A81D33?logo=debian&logoColor=white)
 ![License MIT](https://img.shields.io/badge/License-MIT-green)
@@ -20,7 +20,7 @@ Everything is configured interactively — no manual editing required.
 
 ### Requirements
 
-- Proxmox VE 8+
+- Proxmox VE 8.x or 9.x
 - Internet access on the Proxmox host
 - A domain name pointing to the server (required for SSL)
 
@@ -109,7 +109,7 @@ Alles wird interaktiv konfiguriert — kein manuelles Editieren nötig.
 
 ### Voraussetzungen
 
-- Proxmox VE 8+
+- Proxmox VE 8.x oder 9.x
 - Internetzugang auf dem Proxmox-Host
 - Ein Domainname der auf den Server zeigt (erforderlich für SSL)
 
